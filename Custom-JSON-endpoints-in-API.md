@@ -1,4 +1,3 @@
-# Custom JSON endpoints in API
 This theme provides some custom JSON endpoints in the wp-json API. 
 
 ## Radio (RDS)
