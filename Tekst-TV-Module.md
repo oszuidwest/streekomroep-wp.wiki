@@ -1,3 +1,5 @@
+# Tekst TV Module
+Het CMS bevat een module voor 'Tekst TV'. Deze werkt samen met de [play-out module](https://github.com/oszuidwest/teksttv) die als losse applicatie draait. Het CMS levert de data aan, de play-out module toont het op het beeld.
 
 ## Cyclus samenstellen
 Tekst TV bestaat uit een zichzelf eindeloos herhalende cyclus. In het CMS kan deze cyclus opgebouwd worden. De cyclus bestaat uit verschillende blokken die in een onbeperkte hoeveelheid en samenstelling gebruikt kunnen worden.
@@ -12,7 +14,7 @@ Deze blokken zijn er. Mogelijk wordt dit in de toekomst nog aangevuld.
 ### Artikelen
 Toont een aantal artikelen uit een specifieke categorie of regio. Het aantal is instelbaar, en er zijn filters voor regio of categorie.
 
-Het regio- en categoriefilter werkt als ‘OF’ selectie. Wanneer meerdere regio’s of categorieën geselecteerd worden, wil dit zeggen “pak berichten uit regio1 OF regio2 OF regio3” en niet “pak berichten die in regio1 EN regio2 EN regio3 vallen”. Alleen een aantal artikelen is verplicht. De rest optioneel.
+Het regio- en categoriefilter werkt als ‘OF’ selectie. Wanneer meerdere regio’s of categorieën geselecteerd worden, wil dit zeggen “pak berichten uit regio1 _OF_ regio2 _OF_ regio3” en niet “pak berichten die in regio1 _EN_ regio2 _EN_ regio3 vallen”. Alleen het aantal artikelen is verplicht. De rest optioneel.
 
 <img width="800" alt="Scherm­afbeelding 2024-10-20 om 15 46 39" src="https://github.com/user-attachments/assets/97a6e368-1ae7-45fd-89f2-51ced9c33b74">
 
@@ -21,4 +23,9 @@ Het regio- en categoriefilter werkt als ‘OF’ selectie. Wanneer meerdere regi
 Toont één afbeelding. Afbeelding wordt geüpload in WordPress en het is mogelijk om een begin- en einddatum op te geven. Wanneer geen begin- of einddatum is opgegeven zal de afbeelding altijd getoond worden. Het aantal seconden is per afbeelding in te stellen.
 
 <img width="800* " alt="Scherm­afbeelding 2024-10-20 om 15 47 25" src="https://github.com/user-attachments/assets/124aba50-0811-48c6-bda2-f981d0c6c837">
+
+### Reclame
+Toont een reclameblok, met een optionele afbeelding voor en na. Er zijn 10 reclamegroepen. Dit is om te voorkomen dat bepaalde campagnes in hetzelfde blok zitten. Wanner er bijvoorbeeld twee slagers adverteren, kunnen campagnes gegroepeerd worden. Zorg dat iedere groep minstens één keer in de carrousel verschijnt.
+
+<img width="800" alt="Scherm­afbeelding 2024-10-20 om 15 49 07" src="https://github.com/user-attachments/assets/022c3860-1125-46b0-bea8-8cfaebb7c67e">
 
