@@ -1,38 +1,50 @@
 # Opzet Tekst TV Module
 Het CMS bevat een module voor 'Tekst TV'. Deze werkt samen met de [play-out module](https://github.com/oszuidwest/teksttv) die als losse applicatie draait. Het CMS levert de data aan, de play-out module toont het op het beeld.
 
-# Cyclus samenstellen
+## Cyclus samenstellen
 Tekst TV bestaat uit een zichzelf eindeloos herhalende cyclus. In het CMS kan deze cyclus opgebouwd worden. De cyclus bestaat uit verschillende blokken die in een onbeperkte hoeveelheid en samenstelling gebruikt kunnen worden.
 
 Een blok toevoegen kan door de knop “Nieuw blok” en een blok te selecteren. Na het toevoegen kan een blok verwijderd worden met de “–“ bovenaan het blok. Een blok dupliceren kan met het vierkantje bovenaan het blok. De volgorde van blokken kan na het toevoegen vrij aangepast worden. 
 
 <img width="800" alt="Scherm­afbeelding 2024-10-20 om 15 41 25" src="https://github.com/user-attachments/assets/e21cb696-78cb-42db-bffa-fa57dacea729">
 
-# Verschillende typen blokken
+## Verschillende typen blokken
 Deze blokken zijn er. Mogelijk wordt dit in de toekomst nog aangevuld.
 
-## Artikelen
+### Artikelen
 Toont een aantal artikelen uit een specifieke categorie of regio. Het aantal is instelbaar, en er zijn filters voor regio of categorie.
 
 Het regio- en categoriefilter werkt als ‘OF’ selectie. Wanneer meerdere regio’s of categorieën geselecteerd worden, wil dit zeggen “pak berichten uit regio1 _OF_ regio2 _OF_ regio3” en niet “pak berichten die in regio1 _EN_ regio2 _EN_ regio3 vallen”. Alleen het aantal artikelen is verplicht. De rest optioneel.
 
 <img width="800" alt="Scherm­afbeelding 2024-10-20 om 15 46 39" src="https://github.com/user-attachments/assets/97a6e368-1ae7-45fd-89f2-51ced9c33b74">
 
-## Afbeelding
+### Afbeelding
 
 Toont één afbeelding. Afbeelding wordt geüpload in WordPress en het is mogelijk om een begin- en einddatum op te geven. Wanneer geen begin- of einddatum is opgegeven zal de afbeelding altijd getoond worden. Het aantal seconden is per afbeelding in te stellen.
 
 <img width="800* " alt="Scherm­afbeelding 2024-10-20 om 15 47 25" src="https://github.com/user-attachments/assets/124aba50-0811-48c6-bda2-f981d0c6c837">
 
-## Reclame
+### Reclame
 Toont een reclameblok, met een optionele afbeelding voor en na. Er zijn 10 reclamegroepen. Dit is om te voorkomen dat bepaalde campagnes in hetzelfde blok zitten. Wanner er bijvoorbeeld twee slagers adverteren, kunnen campagnes gegroepeerd worden. Zorg dat iedere groep minstens één keer in de carrousel verschijnt.
 
 <img width="800" alt="Scherm­afbeelding 2024-10-20 om 15 49 07" src="https://github.com/user-attachments/assets/022c3860-1125-46b0-bea8-8cfaebb7c67e">
 
-## FM Programmering (nog niet af)
+### FM Programmering (nog niet af)
 Toont de FM Programmering van deze dag. 
 
-# Ticker samenstellen
+## Ticker samenstellen
 De ticker is een balk die onderaan iedere slide verschijnt. Het CMS biedt opties om diverse boodschappen in de ticker te zetten. Ticker-berichten kunnen in een onbeperkte hoeveelheid en samenstelling gebruikt kunnen worden.
 
 <img width="1496" alt="Scherm­afbeelding 2024-10-20 om 16 18 07" src="https://github.com/user-attachments/assets/4b8e1c66-94ba-4018-94ba-da68ad111730">
+
+## Typen ticker-berichten
+Deze ticker-berichten zijn er. Ticker-berichten worden niet automatisch afgebroken en mogen niet langer zijn dan wat het template kan tonen. Mogelijk wordt dit in de toekomst nog volledig herzien.
+
+### Nu op FM
+Toont aan de hand van de ingevoerde programma's in het CMS de tekst "Nu op Radio Rucphen: {{programmanaam}}. Dit is nu hardcoded, als het systeem multi-omroep uitgerold wordt, gaat dit op de schop.
+
+### Straks op FM
+Toont aan de hand van de ingevoerde programma's in het CMS de tekst "Straks op Radio Rucphen: {{programmanaam}}. Dit is nu hardcoded, als het systeem multi-omroep uitgerold wordt, gaat dit op de schop.
+
+### Vrije tekst 
+Eigen op te geven tekst. 
