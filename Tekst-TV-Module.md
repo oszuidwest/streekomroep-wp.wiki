@@ -34,16 +34,18 @@ Toont de FM Programmering van deze dag. 
 ## Ticker samenstellen
 De ticker is een balk die onderaan iedere slide verschijnt. Het CMS biedt opties om diverse boodschappen in de ticker te zetten. Ticker-berichten kunnen in een onbeperkte hoeveelheid en samenstelling gebruikt kunnen worden.
 
+⚠️ Ticker-berichten worden niet automatisch afgebroken en mogen niet langer zijn dan wat het template kan tonen. 
+
 <img width="1496" alt="Scherm­afbeelding 2024-10-20 om 16 18 07" src="https://github.com/user-attachments/assets/4b8e1c66-94ba-4018-94ba-da68ad111730">
 
 ## Typen ticker-berichten
-Deze ticker-berichten zijn er. Ticker-berichten worden niet automatisch afgebroken en mogen niet langer zijn dan wat het template kan tonen. Mogelijk wordt dit in de toekomst nog volledig herzien.
+Deze ticker-berichten zijn er. Mogelijk wordt dit in de toekomst nog volledig herzien.
 
 ### Nu op FM
-Toont aan de hand van de ingevoerde programma's in het CMS de tekst "Nu op Radio Rucphen: {{programmanaam}}. Dit is nu hardcoded, als het systeem multi-omroep uitgerold wordt, gaat dit op de schop.
+Toont aan de hand van de ingevoerde programma's in het CMS de tekst "Nu op Radio Rucphen: {{programmanaam}}". Dit is nu hardcoded, als het systeem multi-omroep uitgerold wordt, gaat dit op de schop.
 
 ### Straks op FM
-Toont aan de hand van de ingevoerde programma's in het CMS de tekst "Straks op Radio Rucphen: {{programmanaam}}. Dit is nu hardcoded, als het systeem multi-omroep uitgerold wordt, gaat dit op de schop.
+Toont aan de hand van de ingevoerde programma's in het CMS de tekst "Straks op Radio Rucphen: {{programmanaam}}". Dit is nu hardcoded, als het systeem multi-omroep uitgerold wordt, gaat dit op de schop.
 
 ### Vrije tekst 
 Eigen op te geven tekst. 
