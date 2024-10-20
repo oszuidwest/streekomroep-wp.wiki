@@ -42,3 +42,6 @@ Mogelijkheid om het bericht alleen op bepaalde dagen te tonen.
 
 ### Extra afbeeldingen
 Mogelijkheid om een of meer afbeeldingen te selecteren die na het artikel worden getoond.
+
+<img width="1496" alt="Scherm­afbeelding 2024-10-20 om 17 21 48" src="https://github.com/user-attachments/assets/bc4a8917-9eda-4944-85da-08c8d38b474d">
+
