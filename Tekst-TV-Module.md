@@ -29,3 +29,7 @@ Toont een reclameblok, met een optionele afbeelding voor en na. Er zijn 10 recla
 
 <img width="800" alt="Scherm­afbeelding 2024-10-20 om 15 49 07" src="https://github.com/user-attachments/assets/022c3860-1125-46b0-bea8-8cfaebb7c67e">
 
+### FM Programmering (nog niet af)
+Toont de FM Programmering van deze dag. 
+
+## Ticker samenstellen
