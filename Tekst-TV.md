@@ -59,3 +59,15 @@ Een campagne staat doorgaans gelijk aan één uiting die uit een of meerdere sli
 <img width="1496" alt="Scherm­afbeelding 2024-10-20 om 16 42 55" src="https://github.com/user-attachments/assets/ee00e68a-617e-40e8-9375-6b453d59323b">
 
 ### Opties per campagne
+
+#### Slides
+Een campagne bestaat uit een of meer slides die als afbeelding geüpload kunnen worden. Het aantal slides per campagne is onbeperkt. Na het uploaden kan de volgorde van de slides aangepast worden door te slepen.
+
+#### Datum in en datum uit
+Start- en einddatum van de campagne. Indien niet ingevuld: campagne start direct en eindigt nooit.
+
+#### Seconden per slide
+Aantal seconden dat één slide in beeld is. Handig bij campagnes die uit verschillende slides met kleine wijzigingen per slide bevatten.
+
+#### Groep
+Groepeer de campagne in een van de tien groepen. Vergeet niet dat iedere groep met commercials als blok ingepland moet worden in de cyclus.
