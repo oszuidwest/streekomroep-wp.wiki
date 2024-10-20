@@ -2,7 +2,7 @@
 De Tekst TV module is gemaakt met het idee dat het begint met een bericht op de website. Een bericht op de website kan een versie voor Tekst TV hebben. Een invulveld hiervoor is te vinden onder ieder artikel.
 
 > [!TIP]
-> Indien het CMS alleen gebruikt wordt op Tekst TV te vullen, hoeft het artikel voor op de website niet ingevuld te worden. Alleen een kop en versie voor Tekst TV zijn in dat geval nodig.
+> Indien het CMS alleen gebruikt wordt om Tekst TV te vullen, hoeft het artikel voor op de website niet ingevuld te worden. Alleen een kop en versie voor Tekst TV zijn in dat geval nodig.
 
 <img width="800" alt="Scherm­afbeelding 2024-10-20 om 16 52 10" src="https://github.com/user-attachments/assets/970cae30-f510-4ca2-bff1-c061c796986f">
 
