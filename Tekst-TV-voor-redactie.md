@@ -14,7 +14,7 @@ Dit vinkje bepaalt of het bericht op Tekst TV komt of niet. Staat standaard aan.
 ### Versie voor TV (en pagina's)
 Een korte versie van het bericht voor op TV. Bericht moet zo geschreven worden dat het op één slide past. Berichten worden niet automatisch ingekort en vallen van het scherm wanneer ze te lang zijn. Het aantal woorden is per template verschillend en staat niet vast in het CMS.
 
-Het is mogelijk om berichten in verschillende pagina's op te splitsen. Met `---` wordt een pagina-splitsing gemaakt.
+Het is mogelijk om berichten in verschillende pagina's op te splitsen. Met `---` wordt een pagina-splitsing gemaakt. Het is mogelijk om een paragraaf te maken met een enter, maar over het algemeen is dit niet nodig.
 
 Voorbeeld van een korte versie van een bericht:
 
@@ -30,3 +30,6 @@ Voorbeeld van een bericht dat uit meerdere pagina's bestaat:
 
 ### Genereer (als Tekst TV GPT actief is)
 Knop die een korte versie van het bericht schrijft door middel van AI. Vereist de Tekst TV GPT plug-in.
+
+## Geavanceerde opties Tekst TV
+Onder het uitklapvenster 'Extra opties kabelkrant' zijn extra opties te vinden die bij 
