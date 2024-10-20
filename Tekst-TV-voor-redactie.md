@@ -32,4 +32,13 @@ Voorbeeld van een bericht dat uit meerdere pagina's bestaat:
 Knop die een korte versie van het bericht schrijft door middel van AI. Vereist de Tekst TV GPT plug-in.
 
 ## Geavanceerde opties Tekst TV
-Onder het uitklapvenster 'Extra opties kabelkrant' zijn extra opties te vinden die bij 
+Onder het uitklapvenster 'Extra opties kabelkrant' zijn extra opties te vinden die bij een bericht gebruikt kunnen worden.
+
+### Einddatum
+Geeft aan wanneer het bericht niet meer getoond moet worden.
+
+### Dagen
+Mogelijkheid om het bericht alleen op bepaalde dagen te tonen.
+
+### Extra afbeeldingen
+Mogelijkheid om een of meer afbeeldingen te selecteren die na het artikel worden getoond.
