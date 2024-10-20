@@ -19,10 +19,9 @@ Het regio- en categoriefilter werkt als ‘OF’ selectie. Wanneer meerdere regi
 <img width="800" alt="Scherm­afbeelding 2024-10-20 om 15 46 39" src="https://github.com/user-attachments/assets/97a6e368-1ae7-45fd-89f2-51ced9c33b74">
 
 ### Afbeelding
-
 Toont één afbeelding. Afbeelding wordt geüpload in WordPress en het is mogelijk om een begin- en einddatum op te geven. Wanneer geen begin- of einddatum is opgegeven zal de afbeelding altijd getoond worden. Het aantal seconden is per afbeelding in te stellen.
 
-<img width="800* " alt="Scherm­afbeelding 2024-10-20 om 15 47 25" src="https://github.com/user-attachments/assets/124aba50-0811-48c6-bda2-f981d0c6c837">
+<img width="800" alt="Scherm­afbeelding 2024-10-20 om 15 47 25" src="https://github.com/user-attachments/assets/124aba50-0811-48c6-bda2-f981d0c6c837">
 
 ### Reclame
 Toont een reclameblok, met een optionele afbeelding voor en na. Er zijn 10 reclamegroepen. Dit is om te voorkomen dat bepaalde campagnes in hetzelfde blok zitten. Wanner er bijvoorbeeld twee slagers adverteren, kunnen campagnes gegroepeerd worden. Zorg dat iedere groep minstens één keer in de carrousel verschijnt.
