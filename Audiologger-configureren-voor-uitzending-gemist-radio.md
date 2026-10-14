@@ -1,8 +1,20 @@
-Dit thema biedt ondersteuning voor 'uitzending gemist' van radioprogramma's op basis van een audiologger.
+Dit thema biedt 'uitzending gemist' voor radioprogramma's. De opnames zelf komen van een audiologger die buiten WordPress draait en ieder uur een audiobestand via https beschikbaar maakt. Het thema slaat zelf geen audio op, maar linkt alleen naar die bestanden.
 
-## Technische filosofie
-In verband met de beperkingen van shared hosting wordt de audiologger op een aparte server gehost. Deze is bereikbaar via https en serveert ieder uur audio als mp3. Hiermee slaan we twee vliegen in één klap: de compliance recording voor het [CVDM](https://www.cvdm.nl/toestemmingen/lokale-omroep-beginnen) is op orde en we overtreden de voorwaarden van vele shared hosting-providers niet. 
+## Audiologger
+De audiologger draait op een aparte server. Hoe je die opzet, bepaal je zelf. Streekomroep ZuidWest gebruikt de [ZuidWest FM Audio Logger](https://github.com/oszuidwest/zwfm-audiologger). Die neemt ieder uur de stream op en serveert de opnames via `/recordings/<station>/`, met bestandsnamen als `2026-04-30-22.mp3`. Daarmee heb je meteen een compliance-archief voor het [Commissariaat voor de Media](https://www.cvdm.nl).
 
-## Audiologger configureren
-Het aan jezelf hoe je zorgt dat ieder uur opgenomen wordt en beschikbaar is op een https-locatie. Een optie is het [audiologger-script](https://github.com/oszuidwest/audiologger) van Streekomroep ZuidWest gebruiken om ieder uur de radiostream op te nemen. Dit kan bijvoorbeeld op een [VPS van TransIP](https://www.transip.nl/vps/) draaien (#nospon).
+## Instellen in WordPress
+Ga naar **Radio instellingen** in het menu van WordPress en vul daar de velden bij 'Radio - Audiologger' in:
 
+| Veld | Wat vul je in |
+|------|---------------|
+| **Uitzending gemist inschakelen?** | Zet dit aan om de opnames op de programmapagina's te tonen. |
+| **Locatie audiologger** | De url naar de bestanden, met `<date>` op de plek van de bestandsnaam. Bijvoorbeeld: `https://audiologger.example.nl/recordings/zuidwestfm/<date>.mp3` |
+| **Bestandsnaam uren** | Het formaat van de bestandsnaam, in de [date-syntax van PHP](https://www.php.net/manual/en/datetime.format.php). Gebruik `Y-m-d-H` voor de ZuidWest FM Audio Logger. |
+| **Bewaarperiode** | Het aantal dagen dat de audiologger opnames bewaart. Houd dit gelijk aan `keep_days` in de configuratie van de audiologger, anders krijgen luisteraars links naar bestanden die al zijn verwijderd. |
+
+## Wat de luisteraar ziet
+Op de pagina van een gepubliceerd radioprogramma verschijnt een blok 'Uitzending gemist'. Daarin staat voor ieder uur waarop het programma volgens de programmering uitgezonden werd een link naar de opname, gegroepeerd per dag. Het lopende uur staat er nog niet bij. Een programma zonder programmering krijgt geen uitzending gemist.
+
+> [!NOTE]
+> De extensie staat vast in **Locatie audiologger**. Als de stream van codec wisselt (bijvoorbeeld van mp3 naar aac), kiest de audiologger een andere extensie en kloppen de links niet meer.
